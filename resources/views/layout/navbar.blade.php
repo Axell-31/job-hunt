@@ -1,0 +1,39 @@
+@yield('')
+
+  <div class="wrap">
+        <header id="header">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <button id="primary-nav-button" type="button">Menu</button>
+                        <a href="index.html"><div class="logo">
+                            ako si navbar
+                        </div></a>
+                        <nav id="primary-nav" class="dropdown cf">
+                            <ul class="dropdown menu">
+                                <li class='active'><a href="index">Home</a></li>
+
+                               
+                                
+                                <li><a href="">Jobs</a></li>
+
+                                <li>
+                                    <a href="#">About</a>
+                                    <ul class="sub-menu">
+                                        <li><a href="about-us.html">About Us</a></li>
+                                        <li><a href="team.html">Team</a></li>
+                                        <li><a href="blog.html">Blog</a></li>
+                                        <li><a href="testimonials.html">Testimonials</a></li>
+                                        <li><a href="terms.html">Terms</a></li>
+                                    </ul>
+                                </li>
+
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </nav><!-- / #primary-nav -->
+                    </div>
+                </div>
+            </div>
+        </header>
+    </div>
+      
